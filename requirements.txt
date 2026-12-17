@@ -1,0 +1,9 @@
+opencv-python>=4.8,<5
+numpy>=1.24,<3
+pandas>=2.0,<4
+streamlit>=1.37,<2
+Pillow>=10,<12
+reportlab>=4.0,<5
+pypdf>=4.0,<7
+pytest>=8.0,<10
+

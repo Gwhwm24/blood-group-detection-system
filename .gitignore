@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+logs/*.log
+data/blood_group.db
+data/blood_group.db-*
+data/raw_images/*
+!data/raw_images/.gitkeep
+data/processed_images/*
+!data/processed_images/.gitkeep
+data/exports/*
+!data/exports/.gitkeep
+data/reference_imports/*
+!data/reference_imports/.gitkeep
+tmp/
+
